@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade | think bigger</title><meta name="description" content="Como a think bigger usa cookies e os dados de quem entra em contato."><link rel="canonical" href="https://thinkbigger.com.br/privacidade.html"><link rel="icon" href="icone.png">
+<style>@font-face{font-family:Dela;src:url(dela.woff2) format("woff2");font-display:swap}@font-face{font-family:Schibsted;src:url(schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#f0ebe0;color:#183630;font:400 18px/1.6 Schibsted,system-ui,sans-serif}main{max-width:42em;margin:0 auto;padding:clamp(28px,6vw,80px) 20px 80px}h1,h2{font-family:Dela,Impact,sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.02em}h1{font-size:clamp(36px,7vw,64px);margin:40px 0 24px}h2{font-size:clamp(23px,3vw,28px);margin:44px 0 10px}p{margin:0 0 14px}a{color:inherit}button{min-height:50px;padding:0 24px;border:0;border-radius:25px;background:#183630;color:#f0ebe0;font:700 17px Schibsted,sans-serif;cursor:pointer}button:hover{background:#0c211c}:focus-visible{outline:3px solid;outline-offset:3px}
+</style></head><body><main>
+<a href="./">Voltar ao site</a>
+<h1>Privacidade</h1>
+<p>Este site é da think bigger, CNPJ 70.901.629/0001-98, de Florianópolis, SC. Aqui está o que acontece com os seus dados quando você passa por ele.</p>
+<h2>Quando você me chama</h2>
+<p>Se você entrar em contato pelo WhatsApp, por e-mail ou por uma rede social, recebo o que você enviar, como nome, telefone e mensagem. Uso isso para responder, preparar uma proposta e prestar o serviço. Não vendo os seus dados.</p>
+<h2>Cookies e anúncios</h2>
+<p>O site usa o Google Tag Manager para medir visitas e cliques nos botões de contato e saber quais anúncios do Google funcionam. As ferramentas do Google só usam cookies para isso se você aceitar no aviso.</p>
+<p>Se você recusar ou não responder, o Google ainda pode receber sinais técnicos sem esses cookies, como a página aberta, o tipo de navegador e o clique no botão. O site guarda no seu navegador a sua escolha sobre cookies e se o convite do WhatsApp já apareceu.</p>
+<p><button type="button" id="rever">Mudar a minha escolha de cookies</button></p>
+<h2>Quem mais participa</h2>
+<p>O site fica hospedado no GitHub Pages, que pode registrar o endereço IP de quem acessa por segurança. O Google e o WhatsApp tratam dados conforme as políticas deles: <a href="https://policies.google.com/privacy?hl=pt-BR">Google</a>, <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp</a> e <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>. Essas empresas podem guardar dados fora do Brasil.</p>
+<h2>Seus direitos</h2>
+<p>Pela LGPD, você pode pedir para ver, corrigir ou apagar os seus dados, e retirar a sua autorização quando quiser. É só escrever para <a href="mailto:alexcoejunior@gmail.com">alexcoejunior@gmail.com</a>.</p>
+<p>Atualizado em 27 de dezembro de 2026.</p>
+</main><script>document.getElementById('rever').addEventListener('click',function(){
+  try{localStorage.removeItem('cookies-escolha')}catch(e){}
+  // apaga os cookies de medição já criados neste site
+  document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_g(a|cl|id|at)/.test(n))['',';domain='+location.hostname,';domain=.'+location.hostname].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d})});
+  location.href='./';
+});</script></body></html>
