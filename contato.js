@@ -2,7 +2,10 @@
 const AJUSTES = {
   whatsapp: '5548991238070',  // só números, com 55 e DDD
   mensagem: 'Oi, Alex! Vim pelo site da think bigger e quero saber como a minha empresa aparece no Google.',
-  gtm: 'GTM-NBT8D8XR',        // Google Tag Manager. As conversões são configuradas lá.
+  gtm: 'GTM-NBT8D8XR',        // Google Tag Manager
+  conversoes: {               // conversões do Google Ads disparadas direto daqui
+    whatsapp: { send_to: 'AW-18660363166/no4tCNyHlNYdEJ6X-sFF', value: 1.0, currency: 'BRL' },
+  },
 };
 
 {
@@ -40,7 +43,9 @@ const AJUSTES = {
   function medir(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
     const a = e.target.closest('a[href]'), c = a && canal(a.href);
-    if (c && !a.closest('footer')) dataLayer.push({ event: 'clique_' + c, canal: c, lugar: lugar(a) });
+    if (!c || a.closest('footer')) return;
+    dataLayer.push({ event: 'clique_' + c, canal: c, lugar: lugar(a) });
+    if (A.conversoes?.[c]) gtag('event', 'conversion', { ...A.conversoes[c] });
   }
   addEventListener('click', medir); addEventListener('auxclick', medir);
 
