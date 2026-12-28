@@ -11,6 +11,7 @@ HTML, CSS e JavaScript puros, publicados com GitHub Pages. O coelho é 3D em tem
 | `index.html` | textos, estilos e dados estruturados |
 | `pagina.js` | faixa com a frase e abas |
 | `contato.js` | WhatsApp, Google Tag Manager, aviso de cookies e medição dos botões |
+| `ads-temporario.js` | Conta antiga do Google Ads, só até acabar o saldo. Para remover, apague o arquivo e a linha marcada com TEMPORÁRIO no `contato.js` |
 | `contato.css` | visual do botão e do balão |
 | `privacidade.html` | página de privacidade |
 | `cena.js` | coelho: luz, estilo cartoon e movimentos |

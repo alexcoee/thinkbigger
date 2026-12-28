@@ -38,6 +38,8 @@ const AJUSTES = {
     }
   }
 
+  { const t = document.createElement('script'); t.src = BASE + 'ads-temporario.js'; document.head.append(t); }  // TEMPORÁRIO: conta antiga do Google Ads
+
   // ---------- Cliques: um só ponto mede todos os botões ----------
   const canal = u => /wa\.me/.test(u) ? 'whatsapp' : /^mailto:/.test(u) ? 'email' : /instagram\.com/.test(u) ? 'instagram' : /linkedin\.com/.test(u) ? 'linkedin' : /github\.com/.test(u) ? 'github' : '';
   const lugar = a => a.dataset.lugar || (a.closest('.palco') ? 'abertura' : a.closest('.fim') ? 'contato' : 'pagina');
