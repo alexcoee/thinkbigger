@@ -3,7 +3,7 @@
 // A conta principal (AW-18660363166) fica no contato.js e não depende de nada daqui.
 {
   const CONTA = 'AW-16705526296';
-  const ROTULO = 'NOPpCK_IwtMZEJi06J0-';  // rótulo da conversão de clique no WhatsApp desta conta (o que vem depois da barra no send_to)
+  const ROTULO = 'z6p9CMX5jNcdEJi06J0-';  // rótulo da conversão de clique no WhatsApp desta conta (o que vem depois da barra no send_to)
 
   // o consentimento de cookies já foi definido pelo contato.js, que carrega este arquivo
   const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + CONTA; document.head.append(s);
