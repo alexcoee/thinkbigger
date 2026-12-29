@@ -12,6 +12,7 @@ HTML, CSS e JavaScript puros, publicados com GitHub Pages. O coelho é 3D em tem
 | `pagina.js` | faixa com a frase e abas |
 | `contato.js` | WhatsApp, Google Tag Manager, aviso de cookies e medição dos botões |
 | `ads-temporario.js` | Conta antiga do Google Ads, só até acabar o saldo. Para remover, apague o arquivo e a linha marcada com TEMPORÁRIO no `contato.js` |
+| `trabalhos/` | portfólio: landing pages (uma pasta para cada) e vídeos |
 | `contato.css` | visual do botão e do balão |
 | `privacidade.html` | página de privacidade |
 | `cena.js` | coelho: luz, estilo cartoon e movimentos |
@@ -21,7 +22,7 @@ HTML, CSS e JavaScript puros, publicados com GitHub Pages. O coelho é 3D em tem
 
 - Coelho adaptado de [Silent Ash](https://sketchfab.com/3d-models/silent-ash-bc44272e8c1047148b33c913e659fcfa), de Max Panysh, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Conceito original de Mad Kobra. Cores, corpo, roupa e acessórios foram alterados.
 - three.js, licença MIT (`lib/LICENSE`).
-- Fontes Dela Gothic One e Schibsted Grotesk, licença OFL.
+- Fontes Dela Gothic One, Schibsted Grotesk, Bagel Fat One e Montserrat, licença OFL.
 - Ícones de marcas: Simple Icons.
 
 Textos, marca e layout: think bigger, todos os direitos reservados.
