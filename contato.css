@@ -2,7 +2,7 @@
 .bola{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25d366;color:#0c211c;transition:background .2s}.bola:hover{background:#4be084}.bola svg{width:32px;height:32px;fill:currentColor}
 .zap a:focus-visible,.zap button:focus-visible{outline:3px solid #183630;outline-offset:2px;box-shadow:0 0 0 7px #f0ebe0}
 .balao{position:relative;width:min(310px,calc(100vw - 32px));padding:20px;border-radius:18px;background:#fff;color:#183630;box-shadow:0 10px 30px #18363040;display:grid;grid-template-columns:58px 1fr;gap:14px;align-items:center;transform-origin:100% 100%;animation:surge .28s cubic-bezier(.2,.8,.3,1)}.balao[hidden]{display:none}
-.balao i{width:58px;height:58px;border-radius:50%;background:#a9c4b5 url(capa.webp) 50% 34%/92px auto no-repeat}.balao p{font-size:16px;line-height:1.4;padding-right:18px}.balao b{display:block}
+.balao i{width:58px;height:58px;border-radius:50%;background:#a9c4b5 url(icone.png) center/cover no-repeat}.balao p{font-size:16px;line-height:1.4;padding-right:18px}.balao b{display:block}
 .balao a{grid-column:1/-1;display:grid;place-items:center;min-height:48px;border-radius:24px;background:#183630;color:#f0ebe0;font-weight:700;font-size:17px;text-decoration:none;transition:background .2s}.balao a:hover{background:#0c211c}
 .balao button{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}.balao button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 .canais .principal{grid-column:1/-1;background:#25d366;color:#0c211c}.canais .principal:hover{background:#4be084}

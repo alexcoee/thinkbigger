@@ -1,13 +1,23 @@
-// Faixa de idiomas da abertura e abas de SEO, AEO e GEO.
+// Carrossel dos trabalhos e abas de SEO, AEO e GEO.
 {
-  // faixa da abertura: anda sempre, em qualquer computador; quem preferir para no botão de pausa
-  const faixa = document.querySelector('.faixa'), pausa = document.getElementById('pausa');
-  const passa = faixa.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 34000, iterations: Infinity });
-  let rodando = true;
-  pausa.addEventListener('click', () => {
-    rodando = !rodando; rodando ? passa.play() : passa.pause(); dispatchEvent(new CustomEvent('pausa', { detail: !rodando }));
-    pausa.querySelector('path').setAttribute('d', rodando ? 'M4 2h4v14H4zM10 2h4v14h-4z' : 'M4 2l12 7-12 7z'); pausa.setAttribute('aria-label', rodando ? 'Pausar os movimentos' : 'Continuar os movimentos');
-  });
+  // carrossel: anda sozinho, para com o mouse em cima e aceita arrastar
+  const obras = document.querySelector('.obras'), trilho = obras.querySelector('ul'), base = [...trilho.children], N = base.length;
+  for (let v = 0; v < 4; v++) base.forEach(li => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelector('a').tabIndex = -1; trilho.append(c); });
+  let n = N * 2, mao = null, foi = false, dentro = false, visto = false;
+  const lugar = (i, dx = 0) => { const li = trilho.children[i]; return obras.clientWidth / 2 - li.offsetLeft - li.offsetWidth / 2 + dx; };
+  const poe = (dx = 0, anima = true) => { trilho.classList.toggle('seco', !anima); trilho.style.transform = `translate3d(${lugar(n, dx)}px,0,0)`; if (!anima) trilho.offsetWidth; };
+  const centra = () => { const m = N * 2 + ((n % N) + N) % N; if (m !== n) { n = m; poe(0, false); } };
+  trilho.addEventListener('transitionend', e => { if (e.target === trilho) centra(); });
+  setInterval(() => { if (visto && !dentro && !mao && !document.hidden) { centra(); n++; poe(); } }, 4500);
+  new IntersectionObserver(v => { visto = v[v.length - 1].isIntersecting; }, { threshold: .3 }).observe(obras);
+  obras.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') dentro = true; }); obras.addEventListener('pointerleave', () => { dentro = false; });
+  obras.addEventListener('focusin', e => { if (!e.target.matches(':focus-visible')) return; dentro = true; obras.scrollLeft = 0; const i = base.findIndex(li => li.contains(e.target)); if (i >= 0) { n = N * 2 + i; poe(); } }); obras.addEventListener('focusout', () => { dentro = false; });
+  trilho.addEventListener('pointerdown', e => { if (e.button) return; centra(); mao = { x: e.clientX, id: e.pointerId }; foi = false; });
+  addEventListener('pointermove', e => { if (!mao || e.pointerId !== mao.id) return; const d = e.clientX - mao.x; if (Math.abs(d) > 6) foi = true; if (foi) poe(d, false); });
+  const larga = e => { if (!mao || e.pointerId !== mao.id) return; const d = e.clientX - mao.x; mao = null; if (foi) { if (Math.abs(d) > 50) n -= Math.sign(d); poe(); } };
+  addEventListener('pointerup', larga); addEventListener('pointercancel', larga);
+  trilho.addEventListener('dragstart', e => e.preventDefault()); trilho.addEventListener('click', e => { if (foi) { e.preventDefault(); foi = false; } });
+  addEventListener('resize', () => poe(0, false)); poe(0, false); obras.classList.add('vivo');
 
   const abas = [...document.querySelectorAll('[role=tab]')], tela = document.getElementById('tela'), resp = document.getElementById('resp');
   const TEXTOS = [
