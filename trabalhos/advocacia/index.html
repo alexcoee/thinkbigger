@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sua Advocacia: projeto conceito | think bigger</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Projeto conceito de landing page para advocacia criminal. A advogada e o escritório são fictícios.">
+<meta name="theme-color" content="#17233f">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sua Advocacia: projeto conceito | think bigger">
+<meta property="og:description" content="Landing page para advocacia criminal, com história, áreas de atuação e um laudo comentado.">
+<meta property="og:url" content="https://thinkbigger.com.br/trabalhos/advocacia/">
+<meta property="og:image" content="https://thinkbigger.com.br/trabalhos/img/banner-advocacia-largo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="brygada.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317233f'/%3E%3Cpath d='M9 7v18M16 7v18M23 7v18' stroke='%23d8cec5' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Brygada;src:url(brygada.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Hanken;src:url(hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--nevoa:#e5e9eb;--claro:#fafbfb;--pedra:#d8cec5;--marinho:#17233f;--texto:#242d3c;--suave:#4c5665;--linha:#b9c1c7;--tijolo:#8a4f4b;--lado:clamp(20px,5.4vw,88px)}
+*,::before,::after{box-sizing:border-box}*{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.62 Hanken,system-ui,sans-serif;color:var(--texto);background:var(--claro)}
+img{display:block;width:100%;height:auto}a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+:focus-visible{outline:3px solid var(--tijolo);outline-offset:3px}
+h1,h2,h3{font-family:Brygada,Georgia,serif;color:var(--marinho);text-wrap:balance}
+h1{font-size:clamp(40px,4.9vw,74px);font-weight:500;line-height:1.06;letter-spacing:-.018em}
+h2{font-size:clamp(32px,3.6vw,54px);font-weight:500;line-height:1.12;letter-spacing:-.012em}
+h3{font-size:25px;font-weight:600;line-height:1.25}
+.s{padding:clamp(72px,8.6vw,132px) var(--lado)}
+.t{max-width:58ch;margin-top:18px;font-size:19px}
+.conceito{background:var(--marinho);color:#eef1f3;font-size:15px;min-height:44px;padding:0 var(--lado);display:flex;align-items:center;justify-content:space-between;gap:16px}.conceito a{padding:10px 0}
+.topo{position:sticky;top:0;z-index:20;background:var(--claro);display:flex;align-items:center;gap:24px;padding:12px var(--lado);border-bottom:1px solid var(--linha)}
+.marca{margin-right:auto;text-decoration:none;font:600 22px/1.15 Brygada,serif;color:var(--marinho);min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.marca small{font:400 15px/1.3 Hanken,sans-serif;color:var(--suave)}
+.topo nav{display:flex;gap:4px}.topo nav a{padding:10px 12px;font-size:17px;text-decoration:none}.topo nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:14px 26px;background:var(--marinho);color:#fff;font-size:18px;font-weight:600;border-radius:3px;text-decoration:none;text-align:center}
+.bt:hover{background:#2a3a61}.bt svg{width:22px;height:22px;flex:none}
+
+.abre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--nevoa);min-height:min(780px,calc(100vh - 114px))}
+.abre picture{position:relative;min-height:100%}
+.abre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 20%}
+.abre>div{align-self:center;padding:56px var(--lado) 56px clamp(32px,4.6vw,76px)}
+.abre p{margin:24px 0 32px;font-size:20px;max-width:44ch}
+.abre small{display:block;margin-top:22px;font-size:16px;color:var(--suave)}
+
+.hist{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,104px);align-items:start}
+.hist .texto p{margin-top:22px;max-width:60ch}
+.hist .texto p.abre-hist{font:500 clamp(23px,2vw,29px)/1.4 Brygada,serif;color:var(--marinho)}
+.hist figure{display:grid;gap:14px}
+.hist figure img:last-of-type{width:72%;margin-left:auto}
+.hist figcaption{font-size:16px;color:var(--suave)}
+
+.atua{background:var(--nevoa)}
+.fase{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:20px 56px;padding:36px 0;border-top:1px solid var(--marinho)}
+.fase:first-of-type{margin-top:52px}
+.fase>h3{font-size:clamp(25px,2.2vw,33px);font-weight:500}
+.fase ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:30px 40px}
+.fase li b{display:block;font-size:20px;font-weight:650;line-height:1.35;color:var(--marinho);margin-bottom:6px}
+
+.prova{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:clamp(36px,6vw,104px);align-items:center}
+.perg{list-style:none;padding:0;margin-top:34px}
+.perg li{border-top:1px solid var(--linha)}.perg li:last-child{border-bottom:1px solid var(--linha)}
+.perg button{width:100%;padding:18px 0 18px 20px;min-height:60px;border-left:4px solid transparent}
+.perg b{display:block;font-size:20px;font-weight:600;line-height:1.35;color:var(--suave)}
+.perg span{display:none;margin-top:6px;max-width:54ch}
+.perg [aria-pressed=true]{border-left-color:var(--tijolo)}.perg [aria-pressed=true] b{color:var(--marinho)}.perg [aria-pressed=true] span{display:block}
+.perg button:hover b{color:var(--marinho)}
+.laudo{background:#fff;border:1px solid var(--linha);padding:clamp(24px,3vw,46px);font-size:16px;line-height:1.5;box-shadow:16px 16px 0 var(--pedra)}
+.laudo h3{font-size:22px;padding-bottom:14px;border-bottom:2px solid var(--marinho);margin-bottom:10px}
+.laudo div{padding:12px;margin:0 -12px;border-radius:2px;transition:background .25s}
+.laudo dt{font-weight:650;color:var(--marinho)}.laudo dd{margin:2px 0 0;color:var(--suave)}
+.laudo .on{background:#f0e1dc}.laudo .on dd{color:var(--texto)}
+.laudo small{display:block;margin-top:14px;font-size:15px;color:var(--suave)}
+
+.amb{background:var(--marinho);color:#e3e7ea}.amb h2{color:#fff}
+.fotos{display:flex;gap:10px;margin-top:44px}
+.fotos img{min-width:0;object-fit:cover}
+.fotos img:nth-child(1){flex:1.33;aspect-ratio:1.33;width:0}.fotos img:nth-child(2),.fotos img:nth-child(4){flex:.667;aspect-ratio:.667;width:0}.fotos img:nth-child(3){flex:.8;aspect-ratio:.8;width:0}
+
+.coment{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:48px}
+.coment li{border-top:1px solid var(--marinho);padding-top:24px}
+.coment svg{display:block;width:122px;height:22px;margin-bottom:14px}
+.coment p{font:500 21px/1.45 Brygada,serif}.coment small{display:block;margin-top:16px;font-size:16px;color:var(--suave)}
+
+.como{background:var(--nevoa)}
+.passos{list-style:none;padding:0;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:48px}
+.passos li{counter-increment:p}.passos li::before{content:counter(p);display:block;font:500 46px/1 Brygada,serif;color:var(--tijolo);margin-bottom:16px}.passos p{margin-top:8px}
+
+.duv{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px}
+details{border-top:1px solid var(--marinho)}details:last-child{border-bottom:1px solid var(--marinho)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-size:20px;font-weight:600;line-height:1.35;color:var(--marinho)}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;line-height:1;font-weight:300}details[open] summary::after{content:"\2212"}
+details p{padding:0 44px 24px 0;max-width:64ch}
+
+.local{background:var(--pedra);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);padding:0}
+.local>div{padding:clamp(56px,7vw,108px) clamp(32px,5vw,80px) clamp(56px,7vw,108px) var(--lado)}
+.local dl{margin:30px 0 34px}.local dt{font-weight:650;color:var(--marinho)}.local dd{margin:0 0 18px}
+.local svg.mapa{width:100%;height:100%;min-height:380px;display:block}
+
+.pp{background:#183630;color:#f0ebe0;display:grid;grid-template-columns:minmax(0,1.35fr) auto;gap:28px 56px;align-items:center;padding-block:clamp(56px,7vw,96px)}
+.pp h2{color:inherit}.pp p{margin-top:16px;max-width:52ch}.pp .bt{background:#f0ebe0;color:#183630}.pp .bt:hover{background:#fff}.pp :focus-visible{outline-color:#fff}
+footer{background:var(--marinho);color:#ccd3da;padding:40px var(--lado) 110px;font-size:16px;display:grid;gap:10px}
+
+.zap{position:fixed;right:clamp(16px,2.4vw,34px);bottom:clamp(16px,2.4vw,30px);z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.zap .bola{width:62px;height:62px;border-radius:50%;background:#1f6b52;color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px #17233f40}.zap .bola:hover{background:#185440}.zap .bola svg{width:30px;height:30px}
+.balao{position:relative;width:min(320px,calc(100vw - 32px));background:#fff;border:1px solid var(--linha);border-radius:6px;padding:20px;box-shadow:0 10px 30px #17233f33;font-size:17px;line-height:1.5}
+.balao[hidden]{display:none}.balao b{display:block;padding-right:36px;color:var(--marinho)}.balao .bt{width:100%;min-height:48px;margin-top:14px;font-size:17px;background:#1f6b52;padding:10px 16px}.balao .bt:hover{background:#185440}
+.balao .x{position:absolute;top:4px;right:4px;width:44px;height:44px;display:grid;place-items:center;font-size:24px;line-height:1}
+.recado{position:fixed;left:50%;bottom:26px;translate:-50% 0;z-index:50;width:max-content;max-width:calc(100vw - 32px);background:var(--marinho);color:#fff;border-radius:4px;padding:14px 20px;font-size:17px;visibility:hidden;opacity:0;transition:opacity .2s}.recado.on{visibility:visible;opacity:1}
+
+@media(max-width:1060px){.topo nav{display:none}.prova{grid-template-columns:minmax(0,1fr)}.passos{grid-template-columns:1fr 1fr}.fase ul{grid-template-columns:1fr}.duv{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:700px){
+ .topo{gap:12px;padding-block:8px}.topo .bt{min-height:44px;padding:9px 14px;font-size:16px}.marca{font-size:19px}
+ .abre,.hist,.fase,.local,.pp{grid-template-columns:minmax(0,1fr)}
+ .abre picture{min-height:0;height:104vw}.abre img{object-position:50% 0}.abre>div{padding:32px var(--lado) 48px}.abre p{margin:16px 0 24px;font-size:19px}
+ .abre .bt,.local .bt,.pp .bt{width:100%}
+ .fotos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fotos img:nth-child(n){width:100%}.fotos img:nth-child(1){grid-column:span 2}.fotos img:nth-child(3){aspect-ratio:.667}.fotos img:nth-child(4){grid-column:span 2;aspect-ratio:1.3;object-position:50% 78%}
+ .coment,.passos{grid-template-columns:minmax(0,1fr)}.passos li{display:grid;grid-template-columns:44px 1fr;column-gap:12px}.passos li::before{grid-row:span 2}
+ .laudo{box-shadow:8px 8px 0 var(--pedra)}.local svg.mapa{min-height:300px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="conceito"><span>Projeto conceito, advogada fictícia</span><a href="../">Voltar</a></div>
+<header class="topo">
+ <a class="marca" href="#inicio">Helena Arruda Vale<small>Advocacia criminal</small></a>
+ <nav aria-label="Principal"><a href="#historia">História</a><a href="#atuacao">Atuação</a><a href="#pericia">Perícia</a><a href="#local">Local</a></nav>
+ <button class="bt" type="button" data-zap>Conversar</button>
+</header>
+<main id="inicio">
+<section class="abre">
+ <picture><source media="(max-width:700px)" srcset="img/helena-alto.webp"><img src="img/helena.webp" alt="Advogada negra de toga, sorrindo, ao lado da coluna de um tribunal" width="1500" height="1496"></picture>
+ <div><h1>Defesa criminal com atenção à prova pericial</h1>
+ <p>Recebeu uma intimação ou alguém da sua família foi preso? Comece por uma conversa reservada, para entender o que está acontecendo e quais são os próximos passos.</p>
+ <button class="bt" type="button" data-zap><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/><path d="M9 9.5c.3 2.7 2.6 5 5.3 5.3"/></svg>Conversar pelo WhatsApp</button>
+ <small>Helena Arruda Vale, OAB/UF 000.000. Atendimento em Cidade, UF.</small></div>
+</section>
+
+<section class="s hist" id="historia">
+ <div class="texto"><h2>Aprendi a desconfiar da primeira versão</h2>
+ <p class="abre-hist">Minha mãe trabalhava no cartório do fórum. Eu fazia a lição de casa no corredor, vendo gente esperar horas por uma resposta que cabia em duas frases.</p>
+ <p>Foi ali que decidi estudar Direito. No estágio, passei a ler laudos periciais e percebi que muitos processos eram decididos por páginas que quase ninguém explicava para a família do acusado.</p>
+ <p>Escolhi a área criminal por isso. Leio o inquérito inteiro, visito o local quando faz diferença e converso com peritos antes de definir a linha de defesa.</p>
+ <p>Também explico cada etapa em português simples. Quem responde a um processo já tem preocupação demais para precisar traduzir o próprio advogado.</p></div>
+ <figure><img src="img/retrato.webp" alt="Retrato de Helena, de toga e gravata branca, olhando para o lado" loading="lazy" width="900" height="1077"><img src="img/detalhe.webp" alt="Mãos de Helena segurando o cordão azul da bolsa da toga" loading="lazy" width="1000" height="450"><figcaption>Helena é uma personagem criada para este projeto.</figcaption></figure>
+</section>
+
+<section class="s atua" id="atuacao">
+ <h2>Em que momento está o seu caso?</h2><p class="t">A defesa muda conforme a fase. Veja em quais delas o escritório atua.</p>
+ <div class="fase"><h3>Na investigação</h3><ul>
+  <li><b>Prisão em flagrante</b>Acompanhamento na delegacia e na audiência de custódia, em que o juiz avalia a legalidade da prisão.</li>
+  <li><b>Inquérito policial</b>Presença nos depoimentos, acesso aos autos e pedidos de diligência.</li></ul></div>
+ <div class="fase"><h3>No processo</h3><ul>
+  <li><b>Defesa em ação penal</b>Resposta à acusação, audiências, testemunhas e alegações finais.</li>
+  <li><b>Tribunal do Júri</b>Preparação e defesa em plenário nos crimes dolosos contra a vida.</li>
+  <li><b>Perícia e prova técnica</b>Leitura do laudo, perguntas ao perito e trabalho com assistente técnico.</li>
+  <li><b>Habeas corpus</b>Pedido ao tribunal quando há ameaça ou restrição ilegal à liberdade.</li></ul></div>
+ <div class="fase"><h3>Depois da sentença</h3><ul>
+  <li><b>Recursos</b>Análise da decisão e recurso aos tribunais, dentro do prazo.</li>
+  <li><b>Execução penal</b>Progressão de regime, livramento condicional e remição de pena.</li></ul></div>
+</section>
+
+<section class="s prova" id="pericia">
+ <div><h2>O laudo também pode ser questionado</h2><p class="t">A perícia oficial é uma prova importante, mas não é a palavra final. A defesa pode fazer perguntas ao perito e indicar um assistente técnico. Escolha uma pergunta e veja onde ela aparece no laudo.</p>
+ <ul class="perg">
+  <li><button type="button" aria-pressed="true"><b>O vestígio foi bem guardado?</b><span>A lei pede o registro de cada pessoa que teve contato com o material, da coleta ao descarte. É a cadeia de custódia.</span></button></li>
+  <li><button type="button" aria-pressed="false"><b>O método serve para esse exame?</b><span>O assistente técnico verifica se a técnica usada é adequada e se outra pessoa conseguiria repetir o exame.</span></button></li>
+  <li><button type="button" aria-pressed="false"><b>A conclusão vai além dos dados?</b><span>Dizer que algo é compatível não é o mesmo que afirmar que aconteceu. Essa diferença precisa ficar clara.</span></button></li>
+  <li><button type="button" aria-pressed="false"><b>Ficou alguma pergunta sem resposta?</b><span>As perguntas formais ao perito se chamam quesitos. A defesa pode apresentar os seus e pedir esclarecimentos.</span></button></li>
+ </ul></div>
+ <div class="laudo"><h3>Laudo pericial nº 000/0000</h3><dl>
+  <div class="on"><dt>Material recebido</dt><dd>Um aparelho celular em envelope sem número de lacre. Data da coleta não informada.</dd></div>
+  <div><dt>Método</dt><dd>Extração de dados com programa específico. Versão do programa não informada.</dd></div>
+  <div><dt>Conclusão</dt><dd>As mensagens são compatíveis com o uso do aparelho pelo proprietário.</dd></div>
+  <div><dt>Resposta aos quesitos</dt><dd>1. Sim. 2. Sim. 3. Prejudicado.</dd></div></dl>
+  <small>Documento ilustrativo, sem relação com caso real.</small></div>
+</section>
+
+<section class="s amb"><h2>Um lugar reservado para conversar</h2>
+ <div class="fotos"><img src="img/recepcao.webp" alt="Recepção com balcão claro, plantas e mesa ao fundo" loading="lazy"><img src="img/poltrona.webp" alt="Poltrona de couro preta ao lado de uma estante" loading="lazy"><img src="img/leitura.webp" alt="Sala de leitura com janela, poltrona e livros" loading="lazy"><img src="img/livros.webp" alt="Estatueta da Justiça sobre a mesa, com livros ao fundo" loading="lazy"></div>
+</section>
+
+<section class="s"><h2>Comentários no Google</h2><p class="t">Textos de exemplo. Em um site de cliente entram só comentários reais, escritos pela própria pessoa no perfil dela, com link para o original.</p>
+ <ul class="coment">
+  <li><svg viewBox="0 0 132 24" fill="#a9803c" aria-hidden="true"><path transform="translate(0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(27)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(54)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(81)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(108)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/></svg><p>Exemplo: comentário sobre a clareza das explicações em cada etapa.</p><small>Nome da cliente, no Google</small></li>
+  <li><svg viewBox="0 0 132 24" fill="#a9803c" aria-hidden="true"><path transform="translate(0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(27)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(54)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(81)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(108)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/></svg><p>Exemplo: comentário sobre a atenção com a família durante o atendimento.</p><small>Nome do cliente, no Google</small></li>
+  <li><svg viewBox="0 0 132 24" fill="#a9803c" aria-hidden="true"><path transform="translate(0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(27)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(54)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(81)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/><path transform="translate(108)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7L12 17.6 5.7 21.2l1.5-7L1.8 9.4 9 8.6z"/></svg><p>Exemplo: comentário sobre a pontualidade e o retorno das mensagens.</p><small>Nome da cliente, no Google</small></li>
+ </ul></section>
+
+<section class="s como"><h2>Como começa o atendimento</h2>
+ <ol class="passos">
+  <li><h3>Mensagem</h3><p>Diga seu nome, sua cidade e se há uma data marcada. Não precisa contar o caso por escrito.</p></li>
+  <li><h3>Conversa reservada</h3><p>No escritório ou por vídeo, você conta o que aconteceu. A conversa é sigilosa.</p></li>
+  <li><h3>Leitura dos documentos</h3><p>Inquérito, laudos e decisões são analisados antes de qualquer orientação.</p></li>
+  <li><h3>Caminhos possíveis</h3><p>Você recebe as opções explicadas, com riscos e prazos, e decide se quer seguir.</p></li>
+ </ol></section>
+
+<section class="s duv"><h2>Dúvidas comuns</h2><div>
+ <details open><summary>Recebi uma intimação. O que eu faço?</summary><p>Veja a data, o local e em que condição você foi chamado: testemunha, vítima ou investigado. Guarde o documento e procure orientação antes do dia marcado. Quem é investigado tem direito ao silêncio.</p></details>
+ <details><summary>O que é a audiência de custódia?</summary><p>É a apresentação da pessoa presa em flagrante a um juiz, em regra em até 24 horas. O juiz avalia se a prisão foi legal e se ela deve continuar. A culpa não é julgada nesse momento.</p></details>
+ <details><summary>O que faz um assistente técnico?</summary><p>É um profissional da área do exame, indicado por uma das partes e admitido pelo juiz. Ele analisa o trabalho do perito oficial e pode apresentar um parecer.</p></details>
+ <details><summary>Posso mandar documentos pelo WhatsApp?</summary><p>Prefira combinar antes a forma de envio. Na primeira mensagem, basta o seu nome, a cidade e a data marcada, se houver.</p></details>
+</div></section>
+
+<section class="local" id="local"><div><h2>Onde fica o escritório</h2><dl><dt>Endereço</dt><dd>Rua Exemplo, 200, sala 12<br>Centro, Cidade, UF</dd><dt>Horário</dt><dd>Segunda a sexta, das 9h às 18h, com hora marcada</dd><dt>Atendimento por vídeo</dt><dd>Para outras cidades</dd></dl><button class="bt" type="button" data-zap><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/><path d="M9 9.5c.3 2.7 2.6 5 5.3 5.3"/></svg>Conversar pelo WhatsApp</button></div>
+ <svg class="mapa" viewBox="0 0 760 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrativo do escritório, perto da praça e do fórum"><rect width="760" height="560" fill="#e5e9eb"/><path d="M-20 420 300 330 780 372" stroke="#c3d2dc" stroke-width="54" fill="none"/><g stroke="#fafbfb" stroke-width="20" fill="none"><path d="M-10 130 780 90M-10 260 780 220M120-10 170 570M330-10 372 570M560-10 590 570M-10 505 780 470"/></g><path d="M186 146 332 138 340 236 194 244z" fill="#c9d6cb"/><path d="M596 112 730 105 736 205 602 212z" fill="#d8cec5"/><g font-family="Hanken,sans-serif" font-size="19" fill="#4c5665"><text x="232" y="198">Praça</text><text x="640" y="166">Fórum</text></g><circle cx="460" cy="180" r="24" fill="#17233f"/><circle cx="460" cy="180" r="8" fill="#fff"/><text x="460" y="142" text-anchor="middle" font-family="Hanken,sans-serif" font-size="21" font-weight="650" fill="#17233f">Escritório</text></svg>
+</section>
+</main>
+<section class="s pp"><div><h2>Seu escritório pode ter uma página assim</h2><p>Este é um projeto conceito da think bigger. A sua história, as suas fotos e a sua área de atuação entram no lugar, com atenção às regras de publicidade da OAB.</p></div><a class="bt" href="https://wa.me/5548991238070?text=Oi%2C%20Alex!%20Vi%20o%20projeto%20de%20advocacia%20no%20seu%20portf%C3%B3lio%20e%20quero%20uma%20p%C3%A1gina%20assim." target="_blank" rel="noopener">Quero uma página assim</a></section>
+<footer><p>Projeto conceito da think bigger. A advogada, a história, o escritório e os comentários são fictícios. <a href="../../">thinkbigger.com.br</a></p><p>O conteúdo é informativo e não substitui a orientação de um advogado.</p><p>Fotos: Renaldo Matamoro e Alex Sawyer, no Unsplash. Max Vakhtbovych e outros autores, no Pexels.</p></footer>
+<aside class="zap" aria-label="Contato pelo WhatsApp"><div class="balao" id="balao" hidden><button class="x" type="button" aria-label="Fechar aviso">×</button><b>Precisa de orientação?</b>Diga seu nome e sua cidade. Não precisa contar o caso por escrito.<button class="bt" type="button" data-zap>Abrir conversa</button></div><button class="bola" type="button" data-zap aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/><path d="M9 9.5c.3 2.7 2.6 5 5.3 5.3"/></svg></button></aside>
+<div class="recado" id="recado" role="status"></div>
+<script>
+(function(){
+ var r=document.getElementById('recado'),t,b=document.getElementById('balao'),visto=false;
+ function some(){b.hidden=true;visto=true;try{sessionStorage.setItem('zap-adv','1')}catch(e){}}
+ document.querySelectorAll('[data-zap]').forEach(function(x){x.addEventListener('click',function(){some();r.textContent='Projeto conceito: em um site de cliente, este botão abre o WhatsApp do escritório.';r.classList.add('on');clearTimeout(t);t=setTimeout(function(){r.classList.remove('on')},4500)})});
+ b.querySelector('.x').addEventListener('click',function(){some();document.querySelector('.bola').focus({preventScroll:true})});
+ try{visto=!!sessionStorage.getItem('zap-adv')}catch(e){}
+ // o balão aparece uma vez, depois que a pessoa passa da abertura
+ new IntersectionObserver(function(v,o){if(!v[0].isIntersecting&&!visto){visto=true;b.hidden=false;o.disconnect()}},{rootMargin:'-120px 0px'}).observe(document.querySelector('.abre'));
+ var p=document.querySelectorAll('.perg button'),l=document.querySelectorAll('.laudo dl div');
+ p.forEach(function(x,i){x.addEventListener('click',function(){p.forEach(function(y,j){y.setAttribute('aria-pressed',i===j);l[j].classList.toggle('on',i===j)})})});
+})();
+</script>
+</body>
+</html>
