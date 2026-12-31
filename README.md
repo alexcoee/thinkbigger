@@ -21,7 +21,8 @@ HTML, CSS e JavaScript puros, publicados com GitHub Pages. A abertura é 3D em t
 
 - Mascote da marca, usado no símbolo e em ilustrações do blog, adaptado de [Silent Ash](https://sketchfab.com/3d-models/silent-ash-bc44272e8c1047148b33c913e659fcfa), de Max Panysh, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Conceito original de Mad Kobra. Cores, corpo, roupa e acessórios foram alterados.
 - three.js, licença MIT (Copyright 2010-2025 three.js authors).
-- Fontes Dela Gothic One, Schibsted Grotesk, Bagel Fat One e Montserrat, licença OFL.
+- Fontes Dela Gothic One, Schibsted Grotesk, Bagel Fat One, Montserrat e Archivo, licença OFL.
+- Fotos do projeto da academia: Unsplash e Pexels, com os autores no rodapé da página.
 - Ícones de marcas: Simple Icons.
 
 Textos, marca e layout: think bigger, todos os direitos reservados.
